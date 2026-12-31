@@ -35,13 +35,15 @@ Android 16 (API 36) or newer. Read [LIMITATIONS.md](LIMITATIONS.md) for what has
 
 ## Install
 
-Giser is not on the Play Store. You install it from the release file, `Giser-1.0.apk`.
+Giser is not on the Play Store. Download the APK here: **[Giser-1.0.apk](https://github.com/erwinfad/giser-volume-slider/raw/main/download/Giser-1.0.apk)**.
 
-1. Copy the APK to your phone and open it. Allow your file manager or browser to install apps if Android asks.
+This 1.0 APK itself has not been run on a phone yet; version 0.3, which has the same app code, has been used on Android 17.
+
+1. Download the APK on your phone, or copy it there, and open it. Allow your file manager or browser to install apps if Android asks.
 2. **Samsung:** if the installation is blocked, look for **Auto Blocker** under Settings > Security and privacy. If you turn it off, turn it back on after installing.
 3. If a permission is greyed out, open the **App info** page for Giser, tap the three-dot menu and choose **Allow restricted settings** ("Izinkan setelan terbatas"). Then try the permission again.
 
-To check the file against the published SHA-256 value, run `shasum -a 256 Giser-1.0.apk` on macOS or `sha256sum Giser-1.0.apk` on Linux.
+To check the file against the [published SHA-256 value](download/Giser-1.0.apk.sha256), run `shasum -a 256 Giser-1.0.apk` on macOS or `sha256sum Giser-1.0.apk` on Linux.
 
 ## First setup
 

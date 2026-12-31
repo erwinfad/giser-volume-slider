@@ -35,13 +35,15 @@ Android 16 (API 36) ke atas. Baca [LIMITATIONS.md](LIMITATIONS.md) (bahasa Inggr
 
 ## Cara pasang
 
-Giser tidak ada di Play Store. Aplikasi dipasang dari file rilis, `Giser-1.0.apk`.
+Giser tidak ada di Play Store. Unduh APK-nya di sini: **[Giser-1.0.apk](https://github.com/erwinfad/giser-volume-slider/raw/main/download/Giser-1.0.apk)**.
 
-1. Salin APK ke HP lalu buka. Izinkan pengelola file atau browser memasang aplikasi kalau diminta.
+APK 1.0 ini sendiri belum dijalankan di HP; versi 0.3 dengan kode aplikasi yang sama sudah dipakai di Android 17.
+
+1. Unduh APK di HP, atau salin ke HP, lalu buka. Izinkan pengelola file atau browser memasang aplikasi kalau diminta.
 2. **Samsung:** bila pemasangan ditolak, cari **Auto Blocker** di Pengaturan > Keamanan dan privasi. Kalau kamu matikan, nyalakan lagi setelah selesai.
 3. Bila sebuah izin tampak abu-abu, buka **Info aplikasi** Giser, ketuk menu titik tiga, lalu pilih **Izinkan setelan terbatas**. Setelah itu coba lagi.
 
-Untuk mencocokkan file dengan nilai SHA-256 yang diterbitkan, jalankan `shasum -a 256 Giser-1.0.apk` di macOS atau `sha256sum Giser-1.0.apk` di Linux.
+Untuk mencocokkan file dengan [nilai SHA-256 yang diterbitkan](download/Giser-1.0.apk.sha256), jalankan `shasum -a 256 Giser-1.0.apk` di macOS atau `sha256sum Giser-1.0.apk` di Linux.
 
 ## Setelan awal
 
