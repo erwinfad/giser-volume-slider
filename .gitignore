@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Kunci tanda tangan tidak boleh masuk repo
+keystore.properties
+*.jks
+*.keystore
+rilis/
+# File gambar asli masih memuat metadata; versi bersihnya ada di docs/
+asset/

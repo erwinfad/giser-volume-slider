@@ -1,0 +1,20 @@
+<resources>
+    <color name="brand">#00A800</color>
+    <!-- Hijau untuk teks: warna merek terlalu terang untuk huruf kecil di latar putih. -->
+    <color name="brand_text">#007500</color>
+    <color name="brand_soft">#E3F6E3</color>
+    <color name="page">#F5F8F5</color>
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#132013</color>
+    <color name="ink_soft">#526052</color>
+    <color name="line">#CBD6CB</color>
+
+    <style name="Theme.Giser.Base" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.Giser" parent="Theme.Giser.Base">
+        <item name="android:colorAccent">@color/brand_text</item>
+        <item name="android:windowBackground">@color/page</item>
+    </style>
+</resources>

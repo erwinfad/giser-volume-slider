@@ -1,0 +1,11 @@
+<resources>
+    <color name="brand_text">#5FD35F</color>
+    <color name="brand_soft">#0C380C</color>
+    <color name="page">#101510</color>
+    <color name="card">#1B221B</color>
+    <color name="ink">#EDF4ED</color>
+    <color name="ink_soft">#A6B4A6</color>
+    <color name="line">#3A463A</color>
+
+    <style name="Theme.Giser.Base" parent="@android:style/Theme.Material.NoActionBar" />
+</resources>
